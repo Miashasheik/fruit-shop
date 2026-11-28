@@ -1,5 +1,9 @@
+
 ##fruitshop
 #apple in shop
 ##carrot
 ##banana
-## beet
+##promo
+## mango
+##beet
+
